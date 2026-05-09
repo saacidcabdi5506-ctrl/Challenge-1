@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppin', sans-serif;
+}
+
+body {
+    background-color: rgb(0, 0, 0);
+    padding: 20px;
+}
+
+.header {
+    color: aliceblue;
+    flex-direction: column;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.header .span {
+    color: lightgray;
+    margin-top: 20px;
+    font-weight: lighter;
+    font-size: 17px;
+    margin-bottom: 70px;
+}
+
+.cards {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.cardOne {
+    background-color: rgb(105, 131, 155);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    border-radius: 15px;
+}
+
+.cardOne .emojiOne {
+    background-color: #d8c4a7;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.cardOne h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.cardOne .span2 {
+    font-weight: lighter;
+    font-size: 16px;
+    color: lightgray;
+    margin-bottom: 15px;
+}
+
+.cardOne img {
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.cardTwo {
+    background-color: rgb(105, 131, 155);
+    padding: 10px;
+    width: 300px;
+    height: 432px;
+    flex-direction: column;
+    border-radius: 15px;
+}
+
+.emojiTwo {
+    background-color: aliceblue;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.cardTwo h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.cardTwo .span3 {
+    color: white;
+    font-weight: lighter;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.cardTwo img {
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.cardThree {
+    background-color: rgb(105, 131, 155);
+    padding: 10px;
+    width: 300px;
+    height: 432px;
+    flex-direction: column;
+    border-radius: 15px;
+}
+
+.emojiThree {
+    background-color: aliceblue;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.cardThree h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.cardThree .span4 {
+    color: white;
+    font-weight: lighter;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.cardThree img {
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
